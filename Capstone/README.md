@@ -125,7 +125,7 @@ Feature extraction
 
 ML model training
 
-Neural network modeling.
+Neural network modeling
 
 Evaluation and comparison
 
